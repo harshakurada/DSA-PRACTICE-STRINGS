@@ -95,3 +95,23 @@ No.	Problem	Technique
 9	Compare Strings After Case Conversion	Left + Right
 10	Longest Palindromic Substring	Center expansion (two pointers)
 
+
+# Sliding Window – Strings
+
+## 1. Fixed Size Sliding Window
+
+1. Find All Anagrams in a String (LeetCode 438)
+2. Permutation in String (LeetCode 567)
+3. Maximum Number of Vowels in a Substring of Given Length K (LeetCode 1456)
+4. Count Occurrences of Anagrams
+5. Find the First Repeating Character in Every Window of Size K
+
+## 2. Variable Size Sliding Window
+
+6. Longest Substring Without Repeating Characters (LeetCode 3)
+7. Longest Repeating Character Replacement (LeetCode 424)
+8. Minimum Window Substring (LeetCode 76)
+9. Longest Substring with At Most K Distinct Characters
+10. Longest Substring with Exactly K Distinct Characters
+11. Minimum Window Subsequence
+
